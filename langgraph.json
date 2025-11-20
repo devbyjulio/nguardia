@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "nguardia": "./nguardia.py:nguardia"
+  },
+  "env": ".env"
+}

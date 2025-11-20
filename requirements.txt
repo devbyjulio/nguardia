@@ -1,0 +1,11 @@
+python-dotenv
+tavily-python
+azure-search-documents
+langchain-openai
+langgraph-cli[inmem]
+deepagents
+pyodbc
+requests
+beautifulsoup4
+PyYAML
+urllib3
